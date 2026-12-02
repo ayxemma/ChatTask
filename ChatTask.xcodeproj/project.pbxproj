@@ -24,6 +24,7 @@
 		A10000000000000000000014 /* IntentParserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* IntentParserService.swift */; };
 		A10000000000000000000017 /* ChatSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* ChatSheetView.swift */; };
 		A10000000000000000000018 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* TaskItem.swift */; };
+		A100000000000000000000F1 /* ReminderAlertStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000F1 /* ReminderAlertStyle.swift */; };
 		A10000000000000000000019 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* TaskRowView.swift */; };
 		A1000000000000000000001A /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* CalendarView.swift */; };
 		A1000000000000000000001B /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* RootTabView.swift */; };
@@ -88,6 +89,7 @@
 		A20000000000000000000014 /* IntentParserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentParserService.swift; sourceTree = "<group>"; };
 		A20000000000000000000017 /* ChatSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatSheetView.swift; sourceTree = "<group>"; };
 		A20000000000000000000018 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		A200000000000000000000F1 /* ReminderAlertStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderAlertStyle.swift; sourceTree = "<group>"; };
 		A20000000000000000000019 /* TaskRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRowView.swift; sourceTree = "<group>"; };
 		A2000000000000000000001A /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
 		A2000000000000000000001B /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
@@ -262,6 +264,7 @@
 				A20000000000000000000011 /* ReminderItem.swift */,
 				A20000000000000000000012 /* CalendarEventItem.swift */,
 				A20000000000000000000041 /* CalendarDisplayItem.swift */,
+				A200000000000000000000F1 /* ReminderAlertStyle.swift */,
 				A20000000000000000000018 /* TaskItem.swift */,
 				A2000000000000000000002A /* ReminderOffset.swift */,
 				A2000000000000000000002C /* SubscriptionConfig.swift */,
@@ -363,6 +366,7 @@
 				A10000000000000000000014 /* IntentParserService.swift in Sources */,
 				A10000000000000000000017 /* ChatSheetView.swift in Sources */,
 				A10000000000000000000018 /* TaskItem.swift in Sources */,
+				A100000000000000000000F1 /* ReminderAlertStyle.swift in Sources */,
 				A10000000000000000000019 /* TaskRowView.swift in Sources */,
 				A1000000000000000000001A /* CalendarView.swift in Sources */,
 				A1000000000000000000001B /* RootTabView.swift in Sources */,

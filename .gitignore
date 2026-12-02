@@ -12,3 +12,7 @@ DerivedData/
 *.dSYM.zip
 *.dSYM
 .DS_Store
+
+# Swift Package Manager (test package)
+.build/
+.swiftpm/
